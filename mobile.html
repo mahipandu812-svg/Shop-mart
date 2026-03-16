@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Mobiles</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #b1884a;
+        }
+        
+        .products {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            padding: 30px;
+        }
+        
+        .item {
+            background: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+        }
+        
+        .item img {
+            width: 160px;
+            height: 200px;
+        }
+        
+        button {
+            background: #31c2a9;
+            color: white;
+            border: none;
+            padding: 8px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: purple;
+        }
+    </style>
+
+    <script>
+        function addCart(product) {
+            alert(product + " added to cart");
+        }
+    </script>
+
+</head>
+
+<body>
+
+    <h1 style="text-align:center">Mobile Phones</h1>
+
+    <div class="products">
+
+        <div class="item">
+            <img src="c:\Users\mahip\Downloads\iphone.jpeg">
+            <h3>iPhone</h3>
+            <p>₹1,50,000</p>
+            <button onclick="addCart('iPhone')">Add to Cart</button>
+        </div>
+
+        <div class="item">
+            <img src="c:\Users\mahip\Downloads\samsung.jpeg">
+            <h3>Samsung Galaxy</h3>
+            <p>₹1,20,000</p>
+            <button onclick="addCart('Samsung')">Add to cart</button>
+        </div>
+
+        <div class="item">
+            <img src="c:\Users\mahip\Downloads\oneplus.jpeg">
+            <h3>OnePlus</h3>
+            <p>₹90,000</p>
+            <button onclick="addCart('OnePlus')">Add to cart</button>
+        </div>
+
+        <div class="item">
+            <img src="c:\Users\mahip\Downloads\xiaomi.jpeg">
+            <h3>Xiaomi</h3>
+            <p>₹60,000</p>
+            <button onclick="addCart('Xiaomi')">Add to cart</button>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

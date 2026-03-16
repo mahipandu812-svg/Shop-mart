@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Fashion</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #54679e;
+        }
+        
+        h1 {
+            text-align: center;
+        }
+        
+        .products {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            padding: 30px;
+        }
+        
+        .card {
+            background: rgb(214, 175, 175);
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0px 0px 5px gray;
+        }
+        
+        .card img {
+            width: 180px;
+            height: 200px;
+        }
+        
+        button {
+            background: #ff6600;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+        
+        button:hover {
+            background: #000000;
+        }
+    </style>
+
+    <script>
+        function addCart(product) {
+            alert(product + " added to cart");
+        }
+    </script>
+
+</head>
+
+<body>
+
+    <h1>Fashion Store</h1>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="c:\Users\mahip\Downloads\menshirt.jpeg">
+            <h3>Men Shirt</h3>
+            <p>₹2,000</p>
+            <button onclick="addCart('Men Shirt')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\mahip\Downloads\womendress.jpeg">
+            <h3>Women Dress</h3>
+            <p>₹2,500</p>
+            <button onclick="addCart('Women Dress')">Add to cart</button>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\mahip\Downloads\jacket.jpeg">
+            <h3>Jacket</h3>
+            <p>₹2,250</p>
+            <button onclick="addCart('Jacket')">Add to cart</button>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\mahip\Downloads\shoes.jpeg">
+            <h3>Shoes</h3>
+            <p>₹3,000</p>
+            <button onclick="addCart('Shoes')">Add to cart</button>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

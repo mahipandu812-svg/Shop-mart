@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Electronics</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: rgb(107, 201, 208);
+        }
+        
+        .products {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            padding: 30px;
+        }
+        
+        .item {
+            background: rgb(200, 201, 185);
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+        }
+        
+        .item img {
+            width: 180px;
+            height: 150px;
+        }
+        
+        button {
+            background: rgb(46, 43, 43);
+            padding: 8px;
+            color: grey;
+        }
+    </style>
+
+    <script>
+        function addCart(name) {
+            alert(name + " added to cart");
+        }
+    </script>
+
+</head>
+
+<body>
+
+    <h2 style="text-align:center">Electronics</h2>
+
+    <div class="products">
+
+        <div class="item">
+            <img src="c:\Users\mahip\Downloads\imac.jpeg">
+            <h3>Laptop</h3>
+            <p>₹ 1,500,00</p>
+            <button onclick="addCart('Laptop')">Add to Cart</button>
+        </div>
+
+        <div class="item">
+            <img src="c:\Users\mahip\Downloads\earsets.jpeg">
+            <h3>Headphone</h3>
+            <p>₹1,500</p>
+            <button onclick="addCart('Headphone')">Add to Cart</button>
+        </div>
+
+        <div class="item">
+            <img src="c:\Users\mahip\Downloads\canon camera.jpeg">
+            <h3>Camera</h3>
+            <p>₹2,500,00</p>
+            <button onclick="addCart('Camera')">Add to Cart</button>
+        </div>
+
+        <div class="item">
+            <img src="c:\Users\mahip\Downloads\smart watch.jpeg">
+            <h3>Smart Watch</h3>
+            <p>₹20,000</p>
+            <button onclick="addCart('Watch')">Add to Cart</button>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

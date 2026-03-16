@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Home Appliances</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #a116d8;
+        }
+        
+        .products {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            padding: 30px;
+        }
+        
+        .card {
+            background: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+        }
+        
+        .card img {
+            width: 180px;
+            height: 160px;
+        }
+        
+        button {
+            background: #28a745;
+            color: white;
+            border: none;
+            padding: 10px;
+        }
+        button:hover {
+            background: purple;
+        }
+    </style>
+
+    <script>
+        function addCart(product) {
+            alert(product + " added to cart");
+        }
+    </script>
+
+</head>
+
+<body>
+
+    <h1 style="text-align:center">Home Appliances</h1>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="c:\Users\mahip\Downloads\fridge.jpeg">
+            <h3>Refrigerator</h3>
+            <p>₹45,000</p>
+            <button onclick="addCart('Refrigerator')">Add to cart</button>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\mahip\Downloads\washing machine.jpeg">
+            <h3>Washing Machine</h3>
+            <p>₹60,000</p>
+            <button onclick="addCart('Washing Machine')">Add to cart</button>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\mahip\Downloads\micro owen.jpeg">
+            <h3>Microwave</h3>
+            <p>₹50,000</p>
+            <button onclick="addCart('Microwave')">Add to cart</button>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\mahip\Downloads\ac.jpeg">
+            <h3>Air Conditioner</h3>
+            <p>₹80,000</p>
+            <button onclick="addCart('AC')">Add to cart</button>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

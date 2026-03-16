@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>ShopSmart Home</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: whitesmoke;
+        }
+        
+        header {
+            background: #232f3e;
+            color: white;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .banner video {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+        
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 30px;
+        }
+        
+        .card {
+            background: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0px 0px 5px gray;
+        }
+        
+        .card img {
+            width: 200px;
+            height: 150px;
+            cursor: pointer;
+        }
+        
+        button {
+            background: #ff9900;
+            border: none;
+            padding: 10px;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background: purple;
+        }
+
+    </style>
+    <script>
+        function addCart(name, price) {
+
+            let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+            cart.push({
+                product: name,
+                price: price
+            });
+
+            localStorage.setItem("cart", JSON.stringify(cart));
+
+            alert(name + " added to cart");
+
+        }
+    </script>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h2>ShopSmart</h2>
+
+        <nav>
+            <a href="login.html">Logout</a>
+            <a href="electronics.html">Electronics</a>
+            <a href="grocery.html">Grocery</a>
+            <a href="fashion.html">Fashion</a>
+            <a href="mobile.html">Mobiles</a>
+            <a href="appliance.html">Home Appliances</a>
+            <a href="beauty.html">Beauty</a>
+        </nav>
+        <a href="cart.html"><button>cart</button></a>
+        </nav>
+
+    </header>
+
+    <div class="banner">
+        <video autoplay muted loop>
+<source src="C:\Users\mahip\Downloads\WhatsApp Video 2026-03-16 at 11.57.58.mp4" type="video/mp4">
+</video>
+    </div>
+
+    <h2 style="text-align:center">Shop by Category</h2>
+
+    <div class="categories">
+
+        <div class="card">
+            <img src="C:\Users\mahip\Downloads\WhatsApp Image 2026-03-16 at 12.41.17.jpeg" nclick="openPopup(this)">
+            <h3>Electronics</h3>
+            <a href="electronics.html"><button>Shop Now</button></a>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\mahip\Downloads\grocery.jpeg">
+            <h3>Grocery</h3>
+            <a href="grocery.html"><button>Shop Now</button></a>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\mahip\Downloads\fashion.jpeg">
+            <h3>Fashion</h3>
+            <a href="fashion.html"><button>shop now</button></a>
+
+
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\mahip\Downloads\smartphones.jpeg">
+            <h3>Mobiles</h3>
+            <a href="mobile.html"><button>Shop Now</button></a>
+
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\mahip\Downloads\application.jpeg">
+            <h3>Home Appliances</h3>
+            <a href="appliance.html"><button>Shop Now</button></a>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\mahip\Downloads\beauty.jpeg">
+            <h3>Beauty</h3>
+            <a href="beauty.html"><button>Shop Now</button></a>
+        </div>
+
+    </div>
+
+
+</body>
+
+</html>
